@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarang Ahmed — Lecturer · Software Engineer · Researcher</title>
+<meta name="description" content="Sarang Ahmed — Lecturer at IQRA University, MS Computer Science (SZABIST), Full Stack Developer and Applied Researcher with 8+ years across academia and industry.">
+<meta name="theme-color" content="#07111F">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Styles -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ============================================================
+     PRELOADER
+============================================================ -->
+<div id="preloader">
+  <div class="pre-inner">
+    <div class="pre-logo">SA<span>.</span></div>
+    <div class="pre-bar"><span id="preFill"></span></div>
+    <div class="pre-pct" id="prePct">0%</div>
+  </div>
+</div>
+
+<div class="grain"></div>
+<div class="mesh-bg"></div>
+<canvas id="particles"></canvas>
+
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ============================================================
+     HEADER / NAV
+============================================================ -->
+<header id="siteHeader">
+  <div class="wrap nav-wrap">
+    <a href="#top" class="brand">Sarang<span class="dot-accent">.</span>Ahmed</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" data-nav>About</a>
+      <a href="#experience" data-nav>Experience</a>
+      <a href="#expertise" data-nav>Expertise</a>
+      <a href="#research" data-nav>Research</a>
+      <a href="#projects" data-nav>Projects</a>
+      <a href="#gallery" data-nav>Gallery</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="resume/Sarang_Ahmed_Resume.pdf" download class="btn btn-ghost btn-sm">Resume</a>
+      <a href="#contact" class="btn btn-primary btn-sm">Contact Me</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow" data-aos>
+          <span class="pulse-dot"></span>MS COMPUTER SCIENCE · SZABIST · LECTURER AT IQRA UNIVERSITY
+        </div>
+        <h1 data-aos>
+          <span class="reveal-line">Sarang</span>
+          <span class="reveal-line">Ahmed</span>
+        </h1>
+        <div class="hero-typed-wrap" data-aos>
+          <span class="typed-prefix">I am a</span>
+          <span id="typedRole" class="typed-role"></span>
+        </div>
+        <p class="hero-tagline" data-aos>Inspiring future engineers through innovation, research and technology.</p>
+        <div class="hero-cta" data-aos>
+          <a href="#projects" class="btn btn-primary magnetic">Explore Portfolio <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="resume/Sarang_Ahmed_Resume.pdf" download class="btn btn-ghost magnetic">Download Resume <i class="fa-solid fa-arrow-down"></i></a>
+          <a href="#contact" class="btn btn-outline magnetic">Contact Me</a>
+        </div>
+        <div class="hero-badges" data-aos>
+          <div class="hb-item"><b>8+</b><span>Years Experience</span></div>
+          <div class="hb-item"><b>5</b><span>Universities</span></div>
+          <div class="hb-item"><b>8</b><span>Publications</span></div>
+        </div>
+      </div>
+      <div class="hero-portrait" data-aos>
+        <div class="portrait-ring"></div>
+        <div class="portrait-frame">
+          <img src="images/profile.jpg" alt="Sarang Ahmed">
+        </div>
+        <div class="float-card fc-1"><i class="fa-solid fa-graduation-cap"></i><div><b>MS CS</b><span>SZABIST · 3.47 CGPA</span></div></div>
+        <div class="float-card fc-2"><i class="fa-solid fa-book"></i><div><b>8 Papers</b><span>Published Research</span></div></div>
+        <div class="float-card fc-3"><i class="fa-solid fa-chalkboard-user"></i><div><b>5 Institutes</b><span>Teaching Faculty</span></div></div>
+      </div>
+    </div>
+    <div class="scroll-cue"><span></span>Scroll</div>
+  </section>
+
+  <!-- ============================================================
+       LOGO / UNIVERSITY STRIP
+  ============================================================ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>IQRA UNIVERSITY</span><span>·</span>
+      <span>SZABIST</span><span>·</span>
+      <span>MOHAMMAD ALI JINNAH UNIVERSITY</span><span>·</span>
+      <span>SMIU</span><span>·</span>
+      <span>BENAZIR BHUTTO SHAHEED UNIVERSITY LYARI</span><span>·</span>
+      <span>VIRTUOSOFT</span><span>·</span>
+      <span>IQRA UNIVERSITY</span><span>·</span>
+      <span>SZABIST</span><span>·</span>
+      <span>MOHAMMAD ALI JINNAH UNIVERSITY</span><span>·</span>
+      <span>SMIU</span><span>·</span>
+      <span>BENAZIR BHUTTO SHAHEED UNIVERSITY LYARI</span><span>·</span>
+      <span>VIRTUOSOFT</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-text" data-aos>
+          <div class="eyebrow"><span class="pulse-dot"></span>ABOUT</div>
+          <h2>Bridging the classroom <span class="grad-text">and the codebase.</span></h2>
+          <p class="lead">Sarang Ahmed is a Lecturer and Full Stack Developer with 8+ years of combined experience across software development and academia — currently Permanent Faculty at IQRA University, and Visiting Faculty at SZABIST, Mohammad Ali Jinnah University, SMIU, and Benazir Bhutto Shaheed University Lyari.</p>
+          <p>He holds an MS in Computer Science from SZABIST and a BS in Computer Science from FAST-NUCES. His work spans full-stack engineering, applied AI research, and mobile development — with a teaching philosophy built on turning production-grade engineering practice into classroom-ready fundamentals. He is passionate about Android development, software engineering, mentoring, and applied research, and has authored eight research papers spanning AI, cybersecurity, and accessibility.</p>
+        </div>
+        <div class="about-stats" data-aos>
+          <div class="stat-card"><b data-count="8" data-suffix="+">0</b><span>Years of Experience</span></div>
+          <div class="stat-card"><b data-count="5">0</b><span>Universities Served</span></div>
+          <div class="stat-card"><b data-count="8">0</b><span>Research Publications</span></div>
+          <div class="stat-card"><b data-count="20" data-suffix="+">0</b><span>Technologies</span></div>
+          <div class="stat-card"><b data-count="500" data-suffix="+">0</b><span>Students Mentored</span></div>
+          <div class="stat-card"><b data-count="12">0</b><span>Courses Taught</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION
+  ============================================================ -->
+  <section class="section" id="education">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>EDUCATION</div>
+        <h2>Academic foundation.</h2>
+      </div>
+      <div class="edu-timeline">
+        <div class="edu-item" data-aos>
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-body glass-card tilt-card">
+            <span class="edu-date">AUG 2022 — JAN 2024</span>
+            <h3>MS — Computer Science</h3>
+            <p>Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST), Karachi</p>
+            <div class="edu-tags">
+              <span>Cumulative GPA: 3.47</span>
+              <span>Research Methodology</span>
+              <span>NLP · Ethical Hacking · Digital Forensics</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu-item" data-aos>
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-body glass-card tilt-card">
+            <span class="edu-date">AUG 2012 — AUG 2017</span>
+            <h3>BS — Computer Science</h3>
+            <p>National University of Computer &amp; Emerging Sciences (FAST-NUCES), Karachi</p>
+            <div class="edu-tags">
+              <span>PMN'ICT Scholarship — 4 years free education</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE (TEACHING + PROFESSIONAL)
+  ============================================================ -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>EXPERIENCE</div>
+        <h2>Eight years, two disciplines, one throughline.</h2>
+        <p>Teaching appointments across five institutions, alongside a full-stack engineering career spanning startups, agencies and enterprise BI.</p>
+      </div>
+
+      <div class="exp-tabs" data-aos>
+        <button class="exp-tab active" data-tab="teaching">Teaching Faculty</button>
+        <button class="exp-tab" data-tab="industry">Industry Experience</button>
+      </div>
+
+      <div class="exp-panel active" id="teaching">
+        <div class="v-timeline">
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-chalkboard-user"></i><div><h4>Lecturer — Permanent Faculty</h4><span class="v-org">IQRA University</span></div><span class="v-date">Mar 2025 — Current</span></div>
+              <p>Full-time faculty delivering theory and lab courses across the CS/SE curriculum.</p>
+              <div class="v-tags"><span>Programming Fundamentals</span><span>ITC</span><span>Applied Physics</span><span>DBMS</span><span>Business Intelligence</span><span>OOP</span><span>Data Structures</span><span>Web Engineering</span><span>Software Quality Engineering</span><span>Operating Systems</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-chalkboard-user"></i><div><h4>Visiting Lecturer</h4><span class="v-org">SZABIST University</span></div><span class="v-date">Jan 2023 — Jan 2025</span></div>
+              <p>Visiting faculty for undergraduate CS coursework.</p>
+              <div class="v-tags"><span>ITC</span><span>Database Management Systems</span><span>Data Structures &amp; Algorithms</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-chalkboard-user"></i><div><h4>Visiting Lecturer</h4><span class="v-org">Mohammad Ali Jinnah University</span></div><span class="v-date">Sep 2024 — Jan 2025</span></div>
+              <p>Delivered the Mobile Application Development course.</p>
+              <div class="v-tags"><span>Mobile Application Development</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-chalkboard-user"></i><div><h4>Visiting Lecturer</h4><span class="v-org">Benazir Bhutto Shaheed University Lyari</span></div><span class="v-date">Aug 2024 — Jan 2025</span></div>
+              <p>Delivered Data Structures &amp; Algorithms to undergraduate CS students.</p>
+              <div class="v-tags"><span>Data Structures &amp; Algorithms</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-chalkboard-user"></i><div><h4>Visiting Lecturer</h4><span class="v-org">Sindh Madressatul Islam University</span></div><span class="v-date">Sep 2024 — Jan 2025</span></div>
+              <p>Delivered Database Management Systems coursework.</p>
+              <div class="v-tags"><span>Database Management Systems</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="exp-panel" id="industry">
+        <div class="v-timeline">
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-code-branch"></i><div><h4>Faculty Industry Placement Program (FIPP 4.0)</h4><span class="v-org">Virtuosoft</span></div><span class="v-date">Jan 2026</span></div>
+              <p>Full-stack development placement focused on production-grade backend practice.</p>
+              <ul>
+                <li>Full-stack development using Node.js, Express, and MongoDB</li>
+                <li>Implemented Docker for containerization and application deployment</li>
+                <li>Built real-time features with WebSocket and Socket.io</li>
+                <li>Applied Redis caching for performance optimization</li>
+                <li>API testing with Postman and automated testing using Jest</li>
+                <li>Agile practices — sprint planning and daily standups</li>
+                <li>Git workflows, pull requests, and code reviews</li>
+                <li>CI/CD pipelines using GitHub Actions</li>
+              </ul>
+              <div class="v-tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Docker</span><span>Socket.io</span><span>Redis</span><span>Jest</span><span>GitHub Actions</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-briefcase"></i><div><h4>Program Support Officer — CS Department</h4><span class="v-org">SZABIST University</span></div><span class="v-date">Dec 2021 — Feb 2025</span></div>
+              <p>Ran academic operations for BSCS, BSSE, MSCS &amp; MS Cyber Security programs — from faculty hiring support to research symposia and student clearance.</p>
+              <ul>
+                <li>Managed visiting faculty hiring, records, and HR coordination</li>
+                <li>Compiled IRS and arranged Research Symposia twice a year</li>
+                <li>Handled academic issues from admission through degree clearance</li>
+                <li>Provided career counselling and supported the admissions process</li>
+                <li>Reported HEC-required data across CS department programs</li>
+              </ul>
+              <div class="v-tags"><span>Academic Operations</span><span>Research Symposia</span><span>Career Counselling</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-laptop-code"></i><div><h4>Software Developer</h4><span class="v-org">Carpe Diem</span></div><span class="v-date">Jan 2021 — Nov 2021</span></div>
+              <p>Web development projects built on WordPress and PHP.</p>
+              <div class="v-tags"><span>WordPress</span><span>PHP</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-chart-simple"></i><div><h4>Business Intelligence Developer</h4><span class="v-org">Tops and Bottoms USA</span></div><span class="v-date">Feb 2020 — Dec 2020</span></div>
+              <p>Built Power BI reporting for physical and online store sales across Amazon and eBay, and maintained the company's WordPress site.</p>
+              <div class="v-tags"><span>Power BI</span><span>WordPress</span></div>
+            </div>
+          </div>
+
+          <div class="v-item" data-aos>
+            <div class="v-dot"></div>
+            <div class="v-card glass-card">
+              <div class="v-head"><i class="fa-solid fa-cart-shopping"></i><div><h4>Software Engineer</h4><span class="v-org">Rholab Interactive</span></div><span class="v-date">Apr 2018 — Jan 2020</span></div>
+              <p>Developed and maintained an e-commerce platform and WordPress websites.</p>
+              <ul>
+                <li>Developed and maintained the e-commerce website</li>
+                <li>Engaged in bug fixes and build-to-build migrations</li>
+              </ul>
+              <div class="v-tags"><span>E-Commerce</span><span>WordPress</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       COURSES TAUGHT
+  ============================================================ -->
+  <section class="section" id="courses">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>COURSES TAUGHT</div>
+        <h2>Curriculum delivered across five institutions.</h2>
+      </div>
+      <div class="course-grid" data-aos>
+        <div class="course-card"><i class="fa-solid fa-code"></i><h4>Programming Fundamentals</h4></div>
+        <div class="course-card"><i class="fa-solid fa-database"></i><h4>Database Management Systems</h4></div>
+        <div class="course-card"><i class="fa-solid fa-microchip"></i><h4>Operating Systems</h4></div>
+        <div class="course-card"><i class="fa-solid fa-chart-line"></i><h4>Business Intelligence</h4></div>
+        <div class="course-card"><i class="fa-solid fa-cubes"></i><h4>Object-Oriented Programming</h4></div>
+        <div class="course-card"><i class="fa-solid fa-diagram-project"></i><h4>Data Structures</h4></div>
+        <div class="course-card"><i class="fa-solid fa-sitemap"></i><h4>Algorithms</h4></div>
+        <div class="course-card"><i class="fa-solid fa-globe"></i><h4>Web Engineering</h4></div>
+        <div class="course-card"><i class="fa-solid fa-shield-halved"></i><h4>Software Quality Engineering</h4></div>
+        <div class="course-card"><i class="fa-solid fa-mobile-screen-button"></i><h4>Mobile Application Development</h4></div>
+        <div class="course-card"><i class="fa-solid fa-atom"></i><h4>Applied Physics</h4></div>
+        <div class="course-card"><i class="fa-solid fa-network-wired"></i><h4>ITC</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TECHNICAL EXPERTISE
+  ============================================================ -->
+  <section class="section" id="expertise">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>TECHNICAL EXPERTISE</div>
+        <h2>What's under the hood.</h2>
+        <p>Enterprise Java on one side, modern full-stack JavaScript on the other.</p>
+      </div>
+
+      <div class="expertise-grid">
+        <div class="expertise-col" data-aos>
+          <h4>Languages</h4>
+          <div class="ring-row">
+            <div class="ring-item"><svg viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="42"/><circle class="ring-fill" data-pct="90" cx="50" cy="50" r="42"/></svg><span class="ring-label">Java</span></div>
+            <div class="ring-item"><svg viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="42"/><circle class="ring-fill" data-pct="75" cx="50" cy="50" r="42"/></svg><span class="ring-label">C#</span></div>
+            <div class="ring-item"><svg viewBox="0 0 100 100"><circle class="ring-track" cx="50" cy="50" r="42"/><circle class="ring-fill" data-pct="80" cx="50" cy="50" r="42"/></svg><span class="ring-label">C++</span></div>
+          </div>
+        </div>
+
+        <div class="expertise-col" data-aos>
+          <h4>Frameworks &amp; Libraries</h4>
+          <div class="tag-cloud">
+            <span>Spring</span><span>Spring Boot</span><span>Spring Web</span><span>Spring JPA</span>
+            <span>Hibernate</span><span>JUnit</span><span>Spring Test Suite</span><span>Camunda</span>
+            <span>Node.js</span><span>Express</span><span>Socket.io</span>
+          </div>
+          <h4 style="margin-top:28px;">Databases</h4>
+          <div class="tag-cloud"><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span></div>
+        </div>
+
+        <div class="expertise-col" data-aos>
+          <h4>Tools &amp; DevOps</h4>
+          <div class="tag-cloud">
+            <span>Git</span><span>GitHub Actions</span><span>Gradle</span><span>Docker</span>
+            <span>IntelliJ</span><span>Eclipse</span><span>STS</span><span>Postman</span><span>Jest</span>
+          </div>
+          <h4 style="margin-top:28px;">Practice</h4>
+          <div class="tag-cloud"><span>Agile / Scrum</span><span>CI/CD</span><span>OOAD</span><span>REST APIs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       RESEARCH & PUBLICATIONS
+  ============================================================ -->
+  <section class="section" id="research">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>RESEARCH &amp; PUBLICATIONS</div>
+        <h2>Eight papers, four research threads.</h2>
+        <p>Applied AI, cybersecurity, accessibility, and systems reliability — mostly published via Zenodo (CERN European Organization for Nuclear Research) and peer-reviewed journals.</p>
+      </div>
+      <div class="pub-list" data-aos>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">01</span>
+          <div class="pub-body">
+            <h4>Hybrid Semi-Supervised Multimodal YOLO11 Framework for Robust Solar Photovoltaic Panel Defect Detection</h4>
+            <a href="http://doi.org/10.5281/zenodo.20134126" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.20134126 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">02</span>
+          <div class="pub-body">
+            <h4>A Lightweight Adaptive Fault-Tolerant Framework for Real-Time Reliability in Distributed Computing Systems</h4>
+            <a href="https://doi.org/10.5281/zenodo.18052498" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.18052498 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">03</span>
+          <div class="pub-body">
+            <h4>A Context-Aware Learning Framework to Enhance Accessibility for Visually Impaired Students in Higher Education</h4>
+            <span class="pub-meta">PRJ, vol. 3, no. 7, pp. 416–429, Jul. 2025</span>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">04</span>
+          <div class="pub-body">
+            <h4>Automated Assessment and Learning Framework for Competency-Based Training in TEVT Institutions of Sindh, Pakistan</h4>
+            <a href="https://doi.org/10.5281/zenodo.17521252" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.17521252 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">05</span>
+          <div class="pub-body">
+            <h4>AI and Machine Learning-Driven Framework for Early Detection and Prevention of Ransomware Attacks in Banking Systems</h4>
+            <a href="https://doi.org/10.5281/zenodo.17510645" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.17510645 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">06</span>
+          <div class="pub-body">
+            <h4>A Socially Aware AI-Agent Framework for Enhancing Trust and Ethical Interaction in IoT-Mediated Social Environments</h4>
+            <a href="https://doi.org/10.5281/zenodo.18051424" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.18051424 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">07</span>
+          <div class="pub-body">
+            <h4>A Patient-Centric Adaptive AI Agent for Real-Time Clinical Decision Support</h4>
+            <a href="https://doi.org/10.5281/zenodo.18051642" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.18051642 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+        <div class="pub-card glass-card">
+          <span class="pub-num">08</span>
+          <div class="pub-body">
+            <h4>Context-Aware and Explainable Hybrid Classification of Cross-Site Scripting Attacks Using Machine Learning</h4>
+            <a href="https://doi.org/10.5281/zenodo.18387112" target="_blank" class="pub-doi">doi.org/10.5281/zenodo.18387112 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROJECTS
+  ============================================================ -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>PROJECTS</div>
+        <h2>Selected builds.</h2>
+      </div>
+      <div class="proj-grid" data-aos>
+
+        <div class="proj-card glass-card tilt-card">
+          <div class="proj-thumb"><i class="fa-solid fa-car"></i><span>Add screenshot</span></div>
+          <div class="proj-body">
+            <h4>Carpooling System</h4>
+            <p class="proj-cat">Final Year Project</p>
+            <div class="v-tags"><span>OOAD</span><span>System Design</span></div>
+            <div class="proj-links"><a href="#" class="pl"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="pl">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card tilt-card">
+          <div class="proj-thumb"><i class="fa-solid fa-book"></i><span>Add screenshot</span></div>
+          <div class="proj-body">
+            <h4>Library Management System</h4>
+            <p class="proj-cat">Desktop Application</p>
+            <div class="v-tags"><span>C++</span></div>
+            <div class="proj-links"><a href="#" class="pl"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="pl">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card tilt-card">
+          <div class="proj-thumb"><i class="fa-solid fa-calendar-day"></i><span>Add screenshot</span></div>
+          <div class="proj-body">
+            <h4>Daily Event Planner</h4>
+            <p class="proj-cat">Human-Computer Interaction</p>
+            <div class="v-tags"><span>UX Research</span><span>Prototyping</span></div>
+            <div class="proj-links"><a href="#" class="pl"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="pl">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card tilt-card">
+          <div class="proj-thumb"><i class="fa-solid fa-server"></i><span>Add screenshot</span></div>
+          <div class="proj-body">
+            <h4>Remote Data Entry System</h4>
+            <p class="proj-cat">Network Protocol &amp; Standards</p>
+            <div class="v-tags"><span>Networking</span><span>Client-Server</span></div>
+            <div class="proj-links"><a href="#" class="pl"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="pl">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card tilt-card">
+          <div class="proj-thumb"><i class="fa-solid fa-mobile-screen-button"></i><span>Add screenshot</span></div>
+          <div class="proj-body">
+            <h4>Moment Application</h4>
+            <p class="proj-cat">Software Engineering</p>
+            <div class="v-tags"><span>Requirements Engineering</span><span>Mobile</span></div>
+            <div class="proj-links"><a href="#" class="pl"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="pl">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </div>
+        </div>
+
+        <div class="proj-card glass-card tilt-card">
+          <div class="proj-thumb"><i class="fa-solid fa-chart-pie"></i><span>Add screenshot</span></div>
+          <div class="proj-body">
+            <h4>Smartphone Adoption Study</h4>
+            <p class="proj-cat">Statistics Research Paper</p>
+            <div class="v-tags"><span>Statistical Analysis</span></div>
+            <div class="proj-links"><a href="#" class="pl"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="pl">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATIONS
+  ============================================================ -->
+  <section class="section" id="certifications">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>CERTIFICATIONS &amp; TRAINING</div>
+        <h2>Kept current, on both sides of the desk.</h2>
+      </div>
+      <div class="cert-grid" data-aos>
+        <div class="cert-card glass-card">
+          <i class="fa-solid fa-industry"></i>
+          <h4>Faculty Industry Placement 4.0</h4>
+          <span>Virtuosoft · Jan 2026</span>
+        </div>
+        <div class="cert-card glass-card">
+          <i class="fa-solid fa-chalkboard"></i>
+          <h4>Teaching Training Certificate</h4>
+          <span>IU CPLE</span>
+        </div>
+        <div class="cert-card glass-card">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h4>Effective FYP Management</h4>
+          <span>Project Management Tools &amp; Techniques · Jan 2026</span>
+        </div>
+        <div class="cert-card glass-card">
+          <i class="fa-solid fa-list-check"></i>
+          <h4>Project Management Essentials</h4>
+          <span>Tools, Techniques &amp; Best Practices · May 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ACHIEVEMENTS DASHBOARD
+  ============================================================ -->
+  <section class="section" id="achievements">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>ACHIEVEMENTS</div>
+        <h2>By the numbers.</h2>
+      </div>
+      <div class="dash-grid" data-aos>
+        <div class="dash-cell glass-card"><b data-count="347" data-decimals="2" data-suffix="">0</b><span>MS CGPA</span></div>
+        <div class="dash-cell glass-card"><b>4 Yrs</b><span>PMN'ICT Scholarship</span></div>
+        <div class="dash-cell glass-card"><b data-count="8">0</b><span>Research Papers</span></div>
+        <div class="dash-cell glass-card"><b data-count="8" data-suffix="+">0</b><span>Yrs Teaching &amp; Industry</span></div>
+        <div class="dash-cell glass-card"><b data-count="5">0</b><span>Universities Served</span></div>
+        <div class="dash-cell glass-card"><b data-count="12">0</b><span>Courses Delivered</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       GALLERY
+  ============================================================ -->
+  <section class="section" id="gallery">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>GALLERY</div>
+        <h2>Teaching, research, and the rooms in between.</h2>
+        <p>Placeholders below — drop in your photos from lectures, conferences, and workshops.</p>
+      </div>
+      <div class="gallery-masonry" data-aos>
+        <div class="gallery-item ph" data-caption="Lecture Hall — IQRA University"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-item ph tall" data-caption="Research Symposium — SZABIST"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-item ph" data-caption="FYP Workshop"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-item ph" data-caption="FIPP 4.0 — Virtuosoft"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-item ph tall" data-caption="Conference Presentation"><i class="fa-solid fa-image"></i></div>
+        <div class="gallery-item ph" data-caption="Mobile Dev Lab — MAJU"><i class="fa-solid fa-image"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="section" id="testimonials">
+    <div class="wrap">
+      <div class="section-head" data-aos>
+        <div class="eyebrow"><span class="pulse-dot"></span>TESTIMONIALS</div>
+        <h2>Placeholders — swap in real quotes when ready.</h2>
+      </div>
+      <div class="swiper testi-swiper" data-aos>
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="testi-card glass-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p>[Add a quote from a university colleague about Sarang's teaching or research collaboration.]</p>
+              <div class="testi-foot"><div class="testi-avatar">UC</div><div><b>University Colleague</b><span>Department of Computer Science</span></div></div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testi-card glass-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p>[Add a quote from a student about a course Sarang taught.]</p>
+              <div class="testi-avatar" style="display:none;"></div>
+              <div class="testi-foot"><div class="testi-avatar">ST</div><div><b>Student</b><span>BSCS / BSSE Program</span></div></div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="testi-card glass-card">
+              <i class="fa-solid fa-quote-left"></i>
+              <p>[Add a quote from an industry mentor about Sarang's engineering work.]</p>
+              <div class="testi-foot"><div class="testi-avatar">IM</div><div><b>Industry Mentor</b><span>Faculty Industry Placement Program</span></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-info" data-aos>
+          <div class="eyebrow"><span class="pulse-dot"></span>CONTACT</div>
+          <h2>Let's talk teaching, <span class="grad-text">research, or code.</span></h2>
+          <p>Open to guest lectures, research collaboration, academic consulting, and full-stack development work.</p>
+          <div class="contact-list">
+            <a href="mailto:sarangahmed789@gmail.com" class="contact-row"><span class="l"><i class="fa-solid fa-envelope"></i>Email</span><span class="r">sarangahmed789@gmail.com <i class="fa-solid fa-arrow-right"></i></span></a>
+            <a href="tel:+923213280849" class="contact-row"><span class="l"><i class="fa-solid fa-phone"></i>Phone</span><span class="r">+92 321 3280849 <i class="fa-solid fa-arrow-right"></i></span></a>
+            <a href="https://www.linkedin.com/in/sarang-ahmed/" target="_blank" class="contact-row"><span class="l"><i class="fa-brands fa-linkedin"></i>LinkedIn</span><span class="r">/in/sarang-ahmed <i class="fa-solid fa-arrow-right"></i></span></a>
+            <div class="contact-row" style="cursor:default;"><span class="l"><i class="fa-solid fa-location-dot"></i>Location</span><span class="r">Karachi, Pakistan</span></div>
+          </div>
+          <div class="map-placeholder"><i class="fa-solid fa-map-location-dot"></i><span>Interactive map placeholder — Karachi, Pakistan</span></div>
+        </div>
+        <div class="glass-card contact-form-card" data-aos>
+          <form id="contactForm" novalidate>
+            <div class="field"><label>Name</label><input type="text" id="cName" required placeholder="Your full name"><span class="err" id="errName"></span></div>
+            <div class="field"><label>Email</label><input type="email" id="cEmail" required placeholder="you@institution.edu"><span class="err" id="errEmail"></span></div>
+            <div class="field"><label>Subject</label><input type="text" id="cSubject" placeholder="Guest lecture, collaboration, project..."></div>
+            <div class="field"><label>Message</label><textarea id="cMessage" required placeholder="Tell me a bit about it"></textarea><span class="err" id="errMessage"></span></div>
+            <button type="submit" class="btn btn-primary form-submit magnetic">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <p class="form-note" id="formNote">Typically replies within 1–2 business days.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="#top" class="brand">Sarang<span class="dot-accent">.</span>Ahmed</a>
+        <p>Lecturer · Software Engineer · Researcher · Technology Mentor</p>
+      </div>
+      <nav class="foot-links">
+        <a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="foot-social">
+        <a href="mailto:sarangahmed789@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/sarang-ahmed/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="tel:+923213280849"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Sarang Ahmed. All rights reserved.</span>
+      <span>Karachi, Pakistan</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="scroll-top" id="scrollTop"><i class="fa-solid fa-arrow-up"></i></a>
+
+<!-- ============================================================
+     SCRIPTS
+============================================================ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+
+<script src="js/animations.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
